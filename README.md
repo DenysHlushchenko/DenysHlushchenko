@@ -5,8 +5,8 @@
 - 🎓 I'm currently a student at Saxion University of Applied Sciences.
 - 🌱 Currently expanding my expertise in modern web technologies, with a focus on Next.js and React.
 - 💬 Experienced in web development, JavaScript frameworks, and database management.
-- 📧 How to reach me: [denia15042005@gmail.com](mailto:sufidemo@gmail.com)
-- ⚡ Fun fact: I love solving Leetcode problems, building web applications and going to the gym.
+- 📧 How to reach me: [denys.v.hlushchenko@gmail.com](mailto:sufidemo@gmail.com)
+- ⚡ Fun fact: I love building web applications and going to the gym.
 
 ## 🛠️ Technologies  
 
@@ -20,10 +20,12 @@
 
 ## 💻 Languages  
 
-![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=java)  
 ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)  
 ![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript)  
-![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python) 
+![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=openjdk)  
+![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)  
+![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=cplusplus)    
+![Kotlin](https://img.shields.io/badge/-Kotlin-333333?style=flat&logo=kotlin)  
 
 ## 📧 Get in Touch
 
